@@ -1,0 +1,19 @@
+.lt-mixed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:960px){.lt-mixed{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+@media(max-width:620px){.lt-mixed{grid-template-columns:1fr;gap:12px}}
+.lt-mixed-wrap{padding:0 0 8px}
+.lt-mixed .fc-mini{opacity:1;transform:none;animation:none}
+#lt-pager{display:flex;gap:10px;align-items:center;justify-content:center;margin:18px 0 6px}
+#lt-pager .fc-pg{border:1px solid rgba(200,150,58,.45);background:#fff;color:#5c4433;border-radius:8px;padding:8px 14px;font:700 12.5px Cairo,sans-serif;cursor:pointer}
+#lt-pager .fc-pg[disabled]{opacity:.45;cursor:default}
+#lt-pager .fc-pg-n{font:700 12px Cairo,sans-serif;color:#8a7a6a}
+/* شيب المكتبة: مربعات غامقة بأيقونات زي الشكل القديم */
+#fc-filters{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:8px}
+#fc-filters::-webkit-scrollbar{display:none}
+#fc-filters .fc-chip{flex:0 0 auto;background:#171310;color:#F6EFE4;border:1px solid #171310;border-radius:10px;padding:8px 12px;font:700 12.5px/1 Cairo,sans-serif;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;cursor:pointer}
+#fc-filters .fc-chip[aria-pressed="true"]{background:#0B0908;color:#fff;border-color:#C5A059;box-shadow:0 0 0 1px rgba(197,160,89,.45) inset}
+#fc-filters .fc-chip .fc-chip-i{display:inline-flex;width:15px;height:15px;color:#C5A059}
+#fc-filters .fc-chip[aria-pressed="true"] .fc-chip-i{color:#F0D79A}
+#fc-filters .fc-chip::after{display:none!important}
+/* شيل شريط التمرير الرقيق اللي كان باين على الحرف الشمال في الموبايل */
+@media(max-width:620px){html,body{scrollbar-width:none;-ms-overflow-style:none}html::-webkit-scrollbar,body::-webkit-scrollbar,#featured-content::-webkit-scrollbar{width:0;height:0;display:none}}
